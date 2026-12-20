@@ -1,3 +1,4 @@
+import Script from 'next/script'
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
@@ -24,6 +25,12 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <main style={{ minHeight: "60vh" }}>{children}</main>
           <Footer />
         </StoreProvider>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KT5ZV6DP"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
       </body>
     </html>
   );
